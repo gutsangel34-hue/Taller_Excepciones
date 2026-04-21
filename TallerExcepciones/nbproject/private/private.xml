@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project-private xmlns="http://www.netbeans.org/ns/project-private/1">
+    <editor-bookmarks xmlns="http://www.netbeans.org/ns/editor-bookmarks/2" lastBookmarkId="0"/>
+    <open-files xmlns="http://www.netbeans.org/ns/projectui-open-files/2">
+        <group>
+            <file>file:/C:/Users/ASUS/OneDrive/Documents/NetBeansProjects/TallerExcepciones/src/tallerexcepciones/TallerExcepciones.java</file>
+            <file>file:/C:/Users/ASUS/OneDrive/Documents/NetBeansProjects/TallerExcepciones/src/tallerexcepciones/Main1.java</file>
+            <file>file:/C:/Users/ASUS/OneDrive/Documents/NetBeansProjects/TallerExcepciones/src/tallerexcepciones/Main2.java</file>
+            <file>file:/C:/Users/ASUS/OneDrive/Documents/NetBeansProjects/TallerExcepciones/src/tallerexcepciones/Main3.java</file>
+            <file>file:/C:/Users/ASUS/OneDrive/Documents/NetBeansProjects/TallerExcepciones/src/tallerexcepciones/Main4.java</file>
+            <file>file:/C:/Users/ASUS/OneDrive/Documents/NetBeansProjects/TallerExcepciones/src/tallerexcepciones/Main5.java</file>
+            <file>file:/C:/Users/ASUS/OneDrive/Documents/NetBeansProjects/TallerExcepciones/src/tallerexcepciones/SaldoInsuficienteException.java</file>
+            <file>file:/C:/Users/ASUS/OneDrive/Documents/NetBeansProjects/TallerExcepciones/src/tallerexcepciones/CuentaBancaria.java</file>
+            <file>file:/C:/Users/ASUS/OneDrive/Documents/NetBeansProjects/TallerExcepciones/src/tallerexcepciones/EmailInvalidoException.java</file>
+            <file>file:/C:/Users/ASUS/OneDrive/Documents/NetBeansProjects/TallerExcepciones/src/tallerexcepciones/PasswordDebilException.java</file>
+            <file>file:/C:/Users/ASUS/OneDrive/Documents/NetBeansProjects/TallerExcepciones/src/tallerexcepciones/Usuario.java</file>
+            <file>file:/C:/Users/ASUS/OneDrive/Documents/NetBeansProjects/TallerExcepciones/src/tallerexcepciones/Producto.java</file>
+            <file>file:/C:/Users/ASUS/OneDrive/Documents/NetBeansProjects/TallerExcepciones/src/tallerexcepciones/ProductoNoEncontradoException.java</file>
+            <file>file:/C:/Users/ASUS/OneDrive/Documents/NetBeansProjects/TallerExcepciones/src/tallerexcepciones/StockAgotadoException.java</file>
+            <file>file:/C:/Users/ASUS/OneDrive/Documents/NetBeansProjects/TallerExcepciones/src/tallerexcepciones/Almacen.java</file>
+            <file>file:/C:/Users/ASUS/OneDrive/Documents/NetBeansProjects/TallerExcepciones/src/tallerexcepciones/Figura.java</file>
+            <file>file:/C:/Users/ASUS/OneDrive/Documents/NetBeansProjects/TallerExcepciones/src/tallerexcepciones/DimensionInvalidaException.java</file>
+            <file>file:/C:/Users/ASUS/OneDrive/Documents/NetBeansProjects/TallerExcepciones/src/tallerexcepciones/Circulo.java</file>
+            <file>file:/C:/Users/ASUS/OneDrive/Documents/NetBeansProjects/TallerExcepciones/src/tallerexcepciones/Triangulo.java</file>
+            <file>file:/C:/Users/ASUS/OneDrive/Documents/NetBeansProjects/TallerExcepciones/src/tallerexcepciones/ErrorLecturaException.java</file>
+            <file>file:/C:/Users/ASUS/OneDrive/Documents/NetBeansProjects/TallerExcepciones/src/tallerexcepciones/Sensor.java</file>
+        </group>
+    </open-files>
+</project-private>
